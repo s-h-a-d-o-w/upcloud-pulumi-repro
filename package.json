@@ -1,0 +1,19 @@
+{
+  "name": "upcloud-pulumi-repro",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.25.0",
+  "dependencies": {
+    "@pulumi/pulumi": "^3.219.0",
+    "@upcloud/pulumi-upcloud": "^0.10.2",
+    "typescript": "^5.9.3"
+  }
+}

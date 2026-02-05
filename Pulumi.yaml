@@ -1,0 +1,6 @@
+name: dummy
+runtime:
+  name: nodejs
+  options:
+    packagemanager: pnpm
+description: dummy
